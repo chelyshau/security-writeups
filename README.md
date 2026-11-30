@@ -3,8 +3,8 @@
 Hands-on penetration testing lab writeups covering network pivoting, internal
 network attacks, web application exploitation methodology, and SQL injection
 testing methodology. A PortSwigger Web Security Academy series adds broken
-access control, SSRF, JWT attacks, API security, and server-side template
-injection, one topic at a time.
+access control, SSRF, JWT attacks, API security, server-side template
+injection, and insecure deserialization, one topic at a time.
 
 **About me:** Independent penetration tester and security consultant with
 10+ years of information security experience, including 6 years on the
@@ -53,6 +53,11 @@ Network Penetration Tester) and CEH certifications.
     evaluation from reflection, engine identification by syntax, expressions
     that reach the runtime directly, and unsandboxed engines that hand the
     expression the whole runtime.
+11. [Insecure Deserialization Academy Lab: The Server Believes the Object It Is Handed](11-insecure-deserialization-academy-labs.md)
+    - one Academy lab (PHP serialized session object) in four patterns:
+    encoding mistaken for authentication, authorization carried inside the
+    client-supplied object, format grammar deciding which edits are free,
+    and deserializers that trust the object they rebuild.
 
 All writeups are based on hands-on work in isolated training lab environments
 (PortSwigger Web Security Academy and TryHackMe labs). No real client or
